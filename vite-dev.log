@@ -1,0 +1,23 @@
+
+> neeko-eventos@0.1.0 dev
+> vite --host 127.0.0.1 --port 3000
+
+
+  VITE v7.3.3  ready in 420 ms
+
+  ➜  Local:   http://127.0.0.1:3000/
+  ➜  press h + enter to show help
+7:34:56 PM [vite] (client) hmr update /src/index.css
+7:35:24 PM [vite] (client) hmr update /src/index.css, /src/components/InventoryTable.tsx
+7:35:24 PM [vite] (client) hmr update /src/App.tsx, /src/components/WorkspaceDataControls.tsx, /src/pages/DrinksPage.tsx, /src/pages/LeadsPage.tsx, /src/components/InventoryTable.tsx, /src/components/DrinkForm.tsx, /src/components/EventForm.tsx, /src/components/QuoteCalculator.tsx, /src/index.css
+7:35:24 PM [vite] (client) hmr update /src/pages/InventoryPage.tsx, /src/index.css
+7:35:24 PM [vite] (client) hmr update /src/App.tsx, /src/index.css
+7:50:32 PM [vite] (client) hmr update /src/App.tsx, /src/pages/InventoryPage.tsx, /src/pages/ProfitPage.tsx, /src/pages/QuotesPage.tsx, /src/pages/EventsPage.tsx, /src/pages/DrinksPage.tsx, /src/pages/LeadsPage.tsx, /src/pages/DashboardPage.tsx, /src/components/LeadCard.tsx, /src/components/ProfitSummary.tsx, /src/components/PrepList.tsx, /src/components/InventoryTable.tsx, /src/components/QuoteCalculator.tsx, /src/index.css
+7:50:32 PM [vite] (client) hmr update /src/index.css, /src/App.tsx, /src/components/WorkspaceDataControls.tsx, /src/pages/DrinksPage.tsx, /src/pages/LeadsPage.tsx, /src/components/InventoryTable.tsx, /src/components/DrinkForm.tsx, /src/components/EventForm.tsx, /src/components/QuoteCalculator.tsx, /src/pages/InventoryPage.tsx
+7:50:32 PM [vite] (client) hmr update /src/App.tsx, /src/components/WorkspaceDataControls.tsx, /src/pages/DrinksPage.tsx, /src/pages/LeadsPage.tsx, /src/components/InventoryTable.tsx, /src/components/DrinkForm.tsx, /src/components/EventForm.tsx, /src/components/QuoteCalculator.tsx, /src/index.css
+7:50:32 PM [vite] (client) hmr update /src/pages/InventoryPage.tsx, /src/index.css
+7:50:51 PM [vite] (client) hmr update /src/pages/InventoryPage.tsx, /src/index.css
+11:55:50 PM [vite] (client) hmr update /src/index.css
+12:05:01 AM [vite] (client) hmr update /src/pages/PrepPage.tsx, /src/index.css
+12:30:22 AM [vite] (client) hmr update /src/App.tsx, /src/pages/InventoryPage.tsx, /src/pages/ProfitPage.tsx, /src/pages/QuotesPage.tsx, /src/pages/EventsPage.tsx, /src/pages/DrinksPage.tsx, /src/pages/LeadsPage.tsx, /src/pages/DashboardPage.tsx, /src/components/LeadCard.tsx, /src/components/ProfitSummary.tsx, /src/components/PrepList.tsx, /src/components/InventoryTable.tsx, /src/components/QuoteCalculator.tsx, /src/index.css
+12:30:23 AM [vite] (client) hmr update /src/index.css, /src/components/ProfitSummary.tsx
